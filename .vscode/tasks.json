@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build hello",
+      "type": "process",
+      "command": "gcc",
+      "args": ["-std=c11", "-Wall", "-Wextra", "hello.c", "-o", "hello"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "windows": {
+        "args": ["-std=c11", "-Wall", "-Wextra", "hello.c", "-o", "hello.exe"]
+      },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
